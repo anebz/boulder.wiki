@@ -1,18 +1,16 @@
-# Boulder wiki
+# Experiments with classical machine learing models
 
-## Experiments with classical machine learing models
-
-### Multivariate linear regression
+## Multivariate linear regression
 
 There seems to be no linearity between any feature and the occupancy, so this approach is discarded.
 
-### Decision tree
+## Decision tree
 
 Decision trees are used for classification. There is a [regression model](https://scikit-learn.org/stable/auto_examples/tree/plot_tree_regression.html#sphx-glr-auto-examples-tree-plot-tree-regression-py) as well, but multivariate is not supported.  Therefore decision trees and also random forests are discarded.
 
-### Boosting algorithms
+## Boosting algorithms
 
-#### Gradient boosting
+### Gradient boosting
 
 ```python
 from sklearn.ensemble import GradientBoostingRegressor
@@ -49,7 +47,7 @@ With the data as of now, this model creates an average error of 11 points **per 
 
 ![image](https://user-images.githubusercontent.com/17035525/116008204-9a679080-a613-11eb-97e1-2545652f3162.png)
 
-#### XGBoost
+### XGBoost
 
 ```python
 from xgboost import XGBRegressor
@@ -70,7 +68,7 @@ With this model, the average error per point is 3.2 points, much better than the
 
 After splitting train and test data, the error was even lower. 1.05 on average for different splits
 
-#### LightGBM
+### LightGBM
 
 ```python
 from lightgbm import LGBMRegressor
@@ -81,7 +79,7 @@ LightGBM achieves an average error per point of 7.6, more than double than XGBoo
 
 ![image](https://user-images.githubusercontent.com/17035525/116008523-4eb5e680-a615-11eb-931c-bf46992b8de2.png)
 
-#### CatBoost
+### CatBoost
 
 ```python
 # didn't one-hot encode the categorical variables
@@ -102,6 +100,6 @@ model.fit(
 
 The training took 2.5h to complete average error per example was 21.6. Using one-hot encoded parameters might speed up training and improve the error, but still the training is too long for such a small dataset.
 
-### Time series approach
+## Time series approach
 
 TODO
