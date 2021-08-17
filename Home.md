@@ -2,9 +2,7 @@ Welcome to the boulder wiki!
 
 ## Unify interval data
 
-[Issue 23 of the repo](https://github.com/anebz/boulder/issues/239)
-
-Fixed with this script:
+[Issue 23 of the repo](https://github.com/anebz/boulder/issues/239): Fixed with this script:
 
 ```python
 import pandas as pd
