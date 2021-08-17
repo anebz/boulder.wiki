@@ -1,5 +1,10 @@
 Welcome to the boulder wiki!
 
+Other pages in this wiki
+
+* [Initial data cleanup](https://github.com/anebz/boulder/wiki/Initial-data-cleanup)
+* [Classical ML experiments](https://github.com/anebz/boulder/wiki/Classical-ML-experiments)
+
 ## Unify interval data
 
 [Issue 23 of the repo](https://github.com/anebz/boulder/issues/239): Fixed with this script:
