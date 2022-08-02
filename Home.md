@@ -27,25 +27,11 @@ pyenv deactivate
 
 ## Backend Lambda
 
-Set up the [serverless](https://www.serverless.com/framework/docs/getting-started/) directory. This requires AWS credentials.
+Set up NodeJS and AWS CDK. Docker must be running to deploy the Python Lambda function.
 
 ```bash
-cd capture_data/
-sls --verbose
-sls plugin install -n serverless-python-requirements
-```
-
-Before deploying, invoke Lambda function locally:
-
-```bash
-serverless invoke local -f s3tos3
-```
-
-Deploy and invoke the Lambda function.
-
-```bash
-serverless deploy
-serverless invoke -f s3tos3 --log
+export AWS_PROFILE=XXXX
+cdk deploy
 ```
 
 ## Front-end
